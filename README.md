@@ -33,11 +33,11 @@
 
 ## 🌟 Featured Projects
 
-### 📄 AI Resume Analyzer
+### AI Resume Analyzer
 An AI-powered resume analyzer built using Streamlit and Groq that provides ATS scoring and personalized feedback.
 
-### 💯 100 Days of Code
-Daily Python coding challenge to improve problem-solving and programming skills.
+### DYUTI 2027 Website
+Revamped the website for DYUTI 2027 - A national conference held at Rajagiri College of Social Sciences, Kalamassery
 
 ---
 
