@@ -7,14 +7,6 @@
 
 🎓 Currently pursuing MCA at Rajagiri College of Social Sciences(Autonomous), Kalamassery
 
-💻 Love building and learning about Python applications
-
-🌱 Currently learning
-- Python
-- Generative AI
-- Data Structures & Algorithms
-- Oracle SQL
-
 ✨ I enjoy solving problems and creating impactful projects.
 
 ---
